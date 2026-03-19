@@ -72,7 +72,7 @@ end
 local Window = Rayfield:CreateWindow({
     Name="XenonZ", Icon=0,
     LoadingTitle="XenonZ is the best",
-    LoadingSubtitle="Delta X | Gloop Engine",
+    LoadingSubtitle="By Developrrpomax ",
     Theme="BloodMoon",
     DisableRayfieldPrompts=false,
     DisableBuildWarnings=true,
@@ -3397,7 +3397,7 @@ do
 end
 
 MusicTab:CreateButton({
-    Name="▶ Play Now (test)",
+    Name="▶ Play Now (WIP)",
     Callback=function()
         if LMS.playNow() then
             notify("LMS Music", `Now playing: {LMS.getSelected()}`, 3)
@@ -3425,7 +3425,7 @@ MusicTab:CreateLabel("ONE BOUNCE")
 MusicTab:CreateLabel("Meet Your Making")
 MusicTab:CreateLabel("Faith's Answer  ⭐ New — 4.0.0")
 MusicTab:CreateLabel("You and I  ⭐ New — 4.0.0")
-MusicTab:CreateLabel("⚠ Fill in sndup URLs for Faith's Answer & You and I to enable them")
+MusicTab:CreateLabel("⚠ new 2 lms is not working wait until i get the id")
 MusicTab:CreateLabel("Triggers when exactly 1 survivor and 1 killer remain")
 
 -- ============================================================
